@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef1d9">
+  <title>Sproutbound — little monsters, big roots</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#farm" aria-label="Sproutbound home"><span class="brand-mark">✿</span><span>sprout<span class="brand-light">bound</span><small>WILDROOT VALLEY</small></span></a>
+      <div class="season-card"><div class="season-icon">☀</div><div><b>Sunny season</b><small>Day <span id="day-count">01</span> · early morning</small></div><i></i></div>
+      <div class="nav-label">YOUR LITTLE WORLD</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="farm"><span class="nav-icon">▦</span> Farm <span class="nav-count" id="farm-nav-count">3</span></button>
+        <button class="nav-item" data-view="team"><span class="nav-icon">♧</span> My monsters <span class="nav-count" id="team-nav-count">3</span></button>
+        <button class="nav-item" data-view="research"><span class="nav-icon">⌘</span> Field notes <span class="nav-dot" id="research-dot"></span></button>
+        <button class="nav-item" data-view="market"><span class="nav-icon">⌂</span> Market</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="guide-card"><div class="guide-avatar">🧑‍🌾</div><div><b>Hey, Rowan!</b><small>Rootkeeper · Lv. 3</small></div><span class="tiny-spark">✦</span><p>Your patch is looking lovely. A little exploring might turn up a new friend.</p><div class="xp-track"><span></span></div><small class="xp-caption">240 / 400 ROOT XP</small></div><button class="help-link" id="help-button">ⓘ &nbsp; How to play</button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="breadcrumb"><span>WILDROOT VALLEY</span><b>/</b><strong id="crumb-title">THE PATCH</strong></div><div class="top-actions"><div class="weather-pill"><span>☀️</span><span>24°</span><small>clear skies</small></div><div class="resource-pill coin-pill"><span class="resource-icon">✿</span><span id="coins">180</span><small>petals</small><button class="plus-btn" data-view="market" aria-label="Get petals">+</button></div><div class="resource-pill berry-pill"><span class="resource-icon">●</span><span id="berries">4</span><small>berries</small></div><button class="avatar-button" title="Rootkeeper Rowan">R</button></div></header>
+      <section id="view-root" class="view-root" aria-live="polite"></section>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="modal-root"></div>
+  <script src="game.js"></script>
+</body>
+</html>
