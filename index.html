@@ -17,15 +17,16 @@
       <div class="season-card"><div class="season-icon">☀</div><div><b>Sunny season</b><small>Day <span id="day-count">01</span> · early morning</small></div><i></i></div>
       <div class="nav-label">YOUR LITTLE WORLD</div>
       <nav class="main-nav" aria-label="Main navigation">
-        <button class="nav-item active" data-view="farm"><span class="nav-icon">▦</span> Farm <span class="nav-count" id="farm-nav-count">3</span></button>
+        <button class="nav-item active" data-view="world"><span class="nav-icon">⌖</span> World</button>
+        <button class="nav-item" data-view="farm"><span class="nav-icon">▦</span> Farm <span class="nav-count" id="farm-nav-count">3</span></button>
         <button class="nav-item" data-view="team"><span class="nav-icon">♧</span> My monsters <span class="nav-count" id="team-nav-count">3</span></button>
         <button class="nav-item" data-view="research"><span class="nav-icon">⌘</span> Field notes <span class="nav-dot" id="research-dot"></span></button>
         <button class="nav-item" data-view="market"><span class="nav-icon">⌂</span> Market</button>
       </nav>
-      <div class="sidebar-bottom"><div class="guide-card"><div class="guide-avatar">🧑‍🌾</div><div><b>Hey, Rowan!</b><small>Rootkeeper · Lv. 3</small></div><span class="tiny-spark">✦</span><p>Your patch is looking lovely. A little exploring might turn up a new friend.</p><div class="xp-track"><span></span></div><small class="xp-caption">240 / 400 ROOT XP</small></div><button class="help-link" id="help-button">ⓘ &nbsp; How to play</button></div>
+      <div class="sidebar-bottom"><button class="guide-card sidebar-avatar" data-view="menu"><div class="guide-avatar">🧑‍🌾</div><div><b id="sidebar-name">Hey, Rowan!</b><small>Rootkeeper · Lv. 3</small></div><span class="tiny-spark">✦</span><p>Your patch is looking lovely. A little exploring might turn up a new friend.</p><div class="xp-track"><span></span></div><small class="xp-caption">240 / 400 ROOT XP</small></button><button class="help-link" id="help-button">ⓘ &nbsp; How to play</button></div>
     </aside>
     <main class="main-area">
-      <header class="topbar"><div class="breadcrumb"><span>WILDROOT VALLEY</span><b>/</b><strong id="crumb-title">THE PATCH</strong></div><div class="top-actions"><div class="weather-pill"><span>☀️</span><span>24°</span><small>clear skies</small></div><div class="resource-pill coin-pill"><span class="resource-icon">✿</span><span id="coins">180</span><small>petals</small><button class="plus-btn" data-view="market" aria-label="Get petals">+</button></div><div class="resource-pill berry-pill"><span class="resource-icon">●</span><span id="berries">4</span><small>berries</small></div><button class="avatar-button" title="Rootkeeper Rowan">R</button></div></header>
+      <header class="topbar"><div class="breadcrumb"><span>WILDROOT VALLEY</span><b>/</b><strong id="crumb-title">THE PATCH</strong></div><div class="top-actions"><div class="weather-pill"><span>☀️</span><span>24°</span><small>clear skies</small></div><div class="resource-pill coin-pill"><span class="resource-icon">✿</span><span id="coins">180</span><small>petals</small><button class="plus-btn" data-view="market" aria-label="Get petals">+</button></div><div class="resource-pill berry-pill"><span class="resource-icon">●</span><span id="berries">4</span><small>berries</small></div><button class="avatar-button" data-view="menu" title="Rootkeeper menu">R</button></div></header>
       <section id="view-root" class="view-root" aria-live="polite"></section>
     </main>
   </div>
