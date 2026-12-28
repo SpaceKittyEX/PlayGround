@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#172f2a">
+  <title>Wildroot Valley — A little world to call home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Wildroot Valley home">
+        <span class="brand-mark">✿</span>
+        <span><strong>WILDROOT</strong><small>VALLEY · FIELD JOURNAL</small></span>
+      </a>
+      <div class="season"><span class="sun-icon">☀</span><span><b>SPRING</b><small>Day 04 · 9:20 AM</small></span></div>
+      <div class="top-actions"><span class="save-state"><i></i><span id="saveLabel">All progress saved</span></span><button id="resetBtn" class="icon-button" title="Start a fresh valley" aria-label="Start a fresh valley">↻</button></div>
+    </header>
+
+    <section class="game-layout" aria-label="Wildroot Valley game">
+      <div class="play-column">
+        <div class="scene-heading"><div><span class="eyebrow">YOUR NEW BEGINNING</span><h1>Fernhollow Crossing</h1></div><div class="weather"><span>☀</span> Clear skies <span class="weather-temp">18°</span></div></div>
+        <div class="scene-frame">
+          <canvas id="game" width="640" height="400" aria-label="Explore Fernhollow Crossing. Move with WASD or arrow keys, interact with E."></canvas>
+          <div class="scene-vignette"></div>
+          <div class="location-tag"><span class="pin">⌖</span><span>FERNHOLLOW<br><small>THE OLD MEADOW</small></span></div>
+          <div class="quest-toast" id="toast" role="status"></div>
+          <div id="interactionHint" class="interaction-hint"><kbd>E</kbd><span>Talk to Mira</span></div>
+          <div class="mobile-pad" aria-label="Touch movement controls"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div><button class="touch-action" data-action="interact">✦</button></div>
+        </div>
+        <div class="scene-footer"><span><i class="tiny-dot"></i> A quiet morning in the valley</span><span>WASD / ARROWS <b>MOVE</b><span class="footer-divider">·</span> E <b>INTERACT</b></span></div>
+      </div>
+
+      <aside class="journal" aria-label="Field journal">
+        <div class="journal-header"><div><span class="eyebrow">YOUR FIELD JOURNAL</span><h2>A fresh start</h2></div><span class="journal-flower">✿</span></div>
+        <div class="welcome-card"><div class="welcome-spark">✦</div><p>There's a whole valley<br>waiting to <em>know you.</em></p><small>Take it one little day at a time.</small></div>
+        <section class="journal-section quest-section"><div class="section-title"><h3>Little beginnings</h3><span class="chapter">01 / 03</span></div>
+          <div class="quest-item" id="questMeet"><span class="quest-check">○</span><div><b>Meet your neighbor</b><small>Find Mira near the old well</small></div></div>
+          <div class="quest-item" id="questFriend"><span class="quest-check">○</span><div><b>Make a new friend</b><small>Say hello to a wildling</small></div></div>
+          <div class="quest-item" id="questGarden"><span class="quest-check">○</span><div><b>Plant a little hope</b><small>Tend a garden bed on your farm</small></div></div>
+        </section>
+        <section class="journal-section bag-section"><div class="section-title"><h3>Your satchel</h3><span class="bag-count" id="bagCount">3 things</span></div>
+          <div class="inventory"><div class="item"><span class="item-icon seed-icon">❋</span><span><b>Turnip seeds</b><small>Ready to plant</small></span><strong id="seedCount">× 3</strong></div><div class="item"><span class="item-icon berry-icon">●</span><span><b>Wild berries</b><small>A neighborly gift</small></span><strong id="berryCount">× 2</strong></div><div class="item"><span class="item-icon dew-icon">✦</span><span><b>Morning dew</b><small>Gathered from leaves</small></span><strong id="dewCount">× 1</strong></div></div>
+        </section>
+        <div class="friend-card"><div class="friend-avatar">M</div><div><span class="eyebrow">NEARBY NEIGHBOR</span><b>Mira Willow</b><small id="friendStatus">Maybe she has a moment to chat.</small></div><span class="friend-heart">♡</span></div>
+        <div class="journal-bottom"><span>Made with care, in Fernhollow</span><span>✦</span></div>
+      </aside>
+    </section>
+    <footer class="site-footer"><span>WILDROOT VALLEY <i>✿</i> A SMALL PLACE, FULL OF WONDER</span><span>YOUR ADVENTURE SAVES AS YOU WANDER</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
