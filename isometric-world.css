@@ -1,0 +1,32 @@
+/* Isometric overworld presentation. World coordinates and movement remain unchanged. */
+.overworld-shell{background:#83ab62;border-color:#486d56;box-shadow:6px 6px 0 #acc8a0}
+.tileworld{isolation:isolate;background-color:#83ad63;background-image:linear-gradient(30deg,transparent 48.8%,#d1e6a51c 49.5%,#d1e6a51c 50.5%,transparent 51.2%),linear-gradient(150deg,transparent 48.8%,#d1e6a51c 49.5%,#d1e6a51c 50.5%,transparent 51.2%),linear-gradient(30deg,transparent 48.8%,#496d4017 49.5%,#496d4017 50.5%,transparent 51.2%),linear-gradient(150deg,transparent 48.8%,#496d4017 49.5%,#496d4017 50.5%,transparent 51.2%),radial-gradient(ellipse at 50% 38%,#b4d18455,transparent 68%);background-size:32px 56px,32px 56px,32px 56px,32px 56px,100% 100%;background-position:0 0,16px 28px,16px 28px,0 0,0 0}
+.tileworld:before{z-index:0;pointer-events:none;background:radial-gradient(ellipse at 17% 23%,#d4eaa522,transparent 22%),radial-gradient(ellipse at 84% 73%,#355f3e24,transparent 25%),radial-gradient(ellipse at 51% 58%,#e0d39a1c,transparent 33%)}
+.path{z-index:1;background-color:#d8c58c;background-image:linear-gradient(135deg,#eadbad 0 25%,#d8c58c 25% 72%,#c2af79 72%);border:3px solid #aa9868;box-shadow:inset 0 0 0 3px #eddfb4,0 5px 0 #617b4e;opacity:.98}
+.path-main{width:128px;height:610px;left:296px;top:-90px;transform:rotate(-30deg);transform-origin:center center;clip-path:polygon(14% 0,86% 0,100% 100%,0 100%)}
+.path-cross{width:900px;height:100px;left:-90px;top:165px;transform:rotate(30deg);transform-origin:center center;clip-path:polygon(0 18%,100% 0,100% 82%,0 100%)}
+.pond{z-index:2;width:126px;height:82px;right:13px;bottom:15px;overflow:hidden;border:0;border-radius:0;background:#678e58;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:none;filter:drop-shadow(7px 8px 0 #4f754c)}
+.pond:before{content:'';position:absolute;inset:8px;background:linear-gradient(155deg,#8bcbd0 0 38%,#63a9b0 39% 100%);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.pond i{z-index:1;left:42px;top:27px;width:32px;height:7px;border-radius:50%;background:#c9e8dd;box-shadow:14px 14px 0 -2px #a5d7cf}
+.world-house{z-index:4;height:126px;filter:drop-shadow(7px 9px 0 #496c45);image-rendering:pixelated}
+.house-roof{z-index:3;top:0;width:150px;height:78px;border:0;border-radius:0;clip-path:polygon(50% 0,100% 40%,50% 82%,0 40%);background:linear-gradient(150deg,#f4a17c 0 49%,#c96554 50% 100%);box-shadow:none;filter:drop-shadow(0 0 0 #624b3b)}
+.house-roof:before{content:'';position:absolute;left:50%;top:0;width:0;height:0;transform:none;border:0;background:transparent;box-shadow:none}
+.home-house .house-roof{background:linear-gradient(150deg,#f2cf91 0 49%,#b9854d 50% 100%)}
+.lab-house .house-roof{background:linear-gradient(150deg,#a8c3cc 0 49%,#637f95 50% 100%)}
+.house-wall{z-index:2;top:47px;left:18px;width:116px;height:72px;border:0;border-radius:0;clip-path:polygon(0 13%,75% 0,75% 88%,0 100%);background:linear-gradient(135deg,#f6e5ae 0 52%,#deca91 53% 100%);box-shadow:inset 5px 0 #fff0bf,inset -7px 0 #c6ad75}
+.house-wall:before{z-index:-1;left:75%;right:auto;top:0;bottom:auto;width:36px;height:64px;border:0;background:linear-gradient(90deg,#c1a56f,#a88c60);clip-path:polygon(0 0,100% 20%,100% 100%,0 88%)}
+.house-wall:after{z-index:2;left:13px;top:13px;width:20px;height:18px;border:3px solid #604f40;background:#75b9c1;box-shadow:42px 10px 0 -3px #75b9c1,42px 10px 0 0 #604f40}
+.house-wall i{z-index:3;left:45px;bottom:0;width:24px;height:37px;border:3px solid #59483b;background:#88664b;box-shadow:inset 5px 0 #b18a5e}
+.house-wall b{z-index:4;top:-20px;left:22px;width:76px;padding:2px 3px;background:#416552;border:2px solid #e8dfaa;color:#fff4c9;text-align:center;font-size:8px;letter-spacing:1px;text-shadow:1px 1px #36513e}
+.pixel-tree{z-index:5;width:66px;height:90px;filter:drop-shadow(5px 7px 0 #4d7045);image-rendering:pixelated}
+.pixel-tree:before{z-index:0;left:5px;bottom:1px;width:56px;height:18px;background:#3e674688;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.pixel-tree i{z-index:1;left:25px;bottom:7px;width:17px;height:37px;border:3px solid #4d402d;background:#795b3b;box-shadow:inset 5px 0 #a17b4c}
+.pixel-tree i:before{left:-10px;bottom:-2px;width:8px;height:10px;background:#5e472f}
+.pixel-tree i:after{right:-9px;top:10px;width:8px;height:22px;background:#59452e}
+.pixel-tree b{z-index:3;left:5px;top:12px;width:54px;height:44px;border:0;background:#438348;clip-path:polygon(20% 0,78% 0,78% 12%,100% 12%,100% 73%,82% 73%,82% 100%,18% 100%,18% 86%,0 86%,0 24%,20% 24%);box-shadow:inset 8px 5px #76b95e,inset -9px -8px #2b623b;filter:drop-shadow(3px 3px 0 #315e39)}
+.pixel-tree b:before{left:10px;top:-13px;width:37px;height:25px;border:0;background:#66a952;clip-path:polygon(18% 0,82% 0,82% 18%,100% 18%,100% 82%,76% 82%,76% 100%,20% 100%,20% 82%,0 82%,0 20%,18% 20%);box-shadow:inset 6px 4px #91ca68,inset -5px -5px #4b8c45}
+.pixel-tree b:after{z-index:-1;right:-8px;top:9px;width:19px;height:34px;border:0;background:#326d40;clip-path:polygon(0 0,100% 20%,100% 82%,0 100%);box-shadow:inset -5px -4px #245a38}
+.tree-a{left:20px;top:155px}.tree-b{left:82px;top:175px;transform:scale(.82)}.tree-c{left:650px;top:100px}.tree-d{right:14px;bottom:115px;transform:scale(.9)}.tree-e{left:500px;bottom:18px;transform:scale(.78)}.tree-f{left:190px;top:16px;transform:scale(.72)}
+.npc{z-index:6}.npc-sprite{box-shadow:4px 5px 0 #4a6949}.world-player{z-index:8}
+@media(max-width:900px){.path-main{left:296px}.path-cross{left:-90px}}
+@media(max-width:700px){.tileworld{background-size:32px 56px,32px 56px,32px 56px,32px 56px,100% 100%}.world-house{filter:drop-shadow(5px 7px 0 #496c45)}}
