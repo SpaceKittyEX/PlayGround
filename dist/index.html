@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#d8f0d6" />
+    <meta name="description" content="Explore a tiny wild world, meet its curious creatures, and make camp beneath the stars." />
+    <title>Wildtrail — Little Creature Camp</title>
+    <script type="module" crossorigin src="/assets/index-B5d19uIO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-irZ75JrC.css">
+  </head>
+  <body>
+    <div id="game-shell">
+      <canvas id="world" aria-label="3D creature camp game world"></canvas>
+      <div class="vignette"></div>
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Wildtrail home"><span class="brand-mark">✦</span><span>WILDTRAIL<small>FIELD NOTES · DAY 01</small></span></a>
+        <div class="weather-pill"><span class="sun-icon">☀</span><span>Golden hour</span><i></i><span>18°</span></div>
+        <button class="sound-button" id="sound-toggle" aria-label="Toggle ambience">♫ <span>AMBIENCE ON</span></button>
+      </header>
+      <main class="hud">
+        <section class="quest-card glass" aria-label="Current expedition">
+          <div class="quest-eyebrow"><span class="sparkle">✧</span> TODAY’S LITTLE QUEST</div>
+          <h1 id="quest-title">A warm welcome</h1>
+          <p id="quest-copy">Find Fern the trail guide near the old oak.</p>
+          <div class="quest-progress"><span class="progress-track"><i id="progress-fill"></i></span><b id="progress-label">0 / 1</b></div>
+          <div class="quest-reward"><span>✦</span> Keepsake: <strong>Trailblazer badge</strong></div>
+        </section>
+        <div class="world-label"><span class="label-dot"></span><span>MEADOWLIGHT GROVE</span><span class="label-line"></span></div>
+        <div class="creature-toast glass" id="creature-toast"><span class="toast-icon">♡</span><span><b id="toast-title">A new friend!</b><small id="toast-copy">You made a little connection.</small></span></div>
+      </main>
+      <aside class="right-rail">
+        <div class="mini-map glass" aria-label="Map of the meadow"><span class="map-label">YOUR TRAIL</span><div class="map-art"><i class="map-path"></i><i class="map-pond"></i><i class="map-tree t1">♣</i><i class="map-tree t2">♣</i><i class="map-player">●</i><i class="map-north">N</i></div></div>
+        <div class="party-card glass"><span class="party-caption">TRAIL BUDDIES</span><div class="party-avatar">☁</div><div><b>Mochi</b><small id="buddy-state">your curious pal</small></div><span class="party-heart">♥</span></div>
+      </aside>
+      <footer class="bottom-ui">
+        <div class="controls-hint glass"><span class="key-cluster"><kbd>W</kbd><span><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span></span><span class="control-copy"><b>WANDER</b><small>Move around</small></span><span class="hint-divider"></span><kbd class="key-e">E</kbd><span class="control-copy"><b>CONNECT</b><small>Talk · gather · befriend</small></span></div>
+        <div class="location-chip"><span>⌖</span> Somewhere soft and sunny</div>
+      </footer>
+      <div class="interaction-prompt glass" id="interaction-prompt"><span class="prompt-key">E</span><span id="prompt-text">Say hello</span><span class="prompt-arrow">↗</span></div>
+      <div class="dialogue glass" id="dialogue" role="status" aria-live="polite"><div class="dialogue-avatar">F</div><div><b id="dialogue-name">Fern · Trail guide</b><p id="dialogue-text">You made it! The dew berries around camp are ripe — could you find three for our picnic?</p><small>PRESS <kbd>E</kbd> TO CONTINUE</small></div></div>
+      <div class="mobile-controls" aria-label="Touch game controls"><div class="dpad"><button data-dir="up" aria-label="Move up">▲</button><button data-dir="left" aria-label="Move left">◀</button><button data-dir="down" aria-label="Move down">▼</button><button data-dir="right" aria-label="Move right">▶</button></div><button id="mobile-action" class="mobile-action"><span>✦</span><small>INTERACT</small></button></div>
+      <div class="start-overlay" id="start-overlay"><div class="start-card"><div class="start-brand"><span>✦</span> WILDTRAIL</div><p class="start-kicker">A TINY WORLD TO WANDER</p><h2>Take the<br /><em>scenic route.</em></h2><p class="start-description">Meet your new trail buddy, say hello to the locals, and make a little camp magic.</p><button id="start-button" class="start-button">Step into the meadow <span>↗</span></button><div class="start-meta"><span>◉ 3 min of calm</span><span>✧ best with sound</span></div></div><div class="start-sun"></div><div class="start-caption">MEADOWLIGHT GROVE <span>—</span> NORTH TRAIL</div></div>
+      <div class="toast-sr" id="sr-live" aria-live="polite"></div>
+    </div>
+  </body>
+</html>
